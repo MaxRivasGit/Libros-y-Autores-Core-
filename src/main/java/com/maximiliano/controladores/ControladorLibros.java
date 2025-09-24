@@ -8,8 +8,6 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestParam;
-import org.springframework.web.bind.annotation.RequestBody;
-
 
 
 @Controller
@@ -51,18 +49,10 @@ public String formularioLibro() {
     return "formularioLibros";
 }
 
-//@PostMapping("/procesa/libro")
-//public String guardarLibro(@RequestParam String nombreLibro, @RequestParam String nombreAutor, Model model) {
-    //listaLibros.put(nombreLibro, nombreAutor);
-    //model.addAttribute("mensaje", "Libro agregado correctamente");
-    //return "redirect:/libros"; 
-//}
-
 @PostMapping("/procesa/libro")
 public String guardarLibro(@RequestParam ("nombreLibro") String  nombre,
                            @RequestParam ("nombreAutor") String autor){
     listaLibros.put(nombre, autor);
     return "redirect:/libros";
 }
-
 }
