@@ -17,6 +17,5 @@
         </c:forEach>
     </ul>
     <a href="/libros/formulario">Agregar un nuevo libro</a>
-
 </body>
 </html>
